@@ -1,0 +1,21 @@
+{
+ "corpus": "it/lazio/acts",
+ "path": "italy/lazio/acts",
+ "acts": 1908,
+ "future_branch": "futuro",
+ "publisher": "Consiglio regionale del Lazio, Leggi regionali (testo coordinato)",
+ "name": "Lazio",
+ "code": "IT-62",
+ "language": "it",
+ "coverage": "1908 acts, 1908 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2026-10-30",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Consiglio regionale del Lazio, Leggi regionali (testo coordinato).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(icolo|\\.) ?{n}([^0-9]|$)"
+ }
+}
